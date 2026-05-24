@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local/large legacy material kept on disk but not part of the clean thesis repo.
+legacy_original_code/
+*.zip
+*.bsp
+
+# Local environments and editor files.
+/.venv/
+/venv/
+/env/
+.idea/
+.vscode/
+
+# Temporary probes.
+tmp_*.py
+probe_*/

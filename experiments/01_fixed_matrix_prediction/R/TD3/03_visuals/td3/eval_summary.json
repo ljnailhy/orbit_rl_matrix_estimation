@@ -1,0 +1,26 @@
+{
+  "episodes": 1,
+  "intercept_success_rate": 1.0,
+  "mean_terminal_distance": 116.69065068212086,
+  "median_terminal_distance": 116.69065068212086,
+  "mean_min_distance": 116.69065068212086,
+  "mean_pursuer_fuel": 218.967303157659,
+  "mean_evader_fuel": 121.69184449780003,
+  "mean_log_param_mse": 2.7562335850532987e-05,
+  "mean_pred_r_e": 1591172.9884612032,
+  "mean_true_r_e": 1583333.3333333333,
+  "mean_pred_r_e_diag": [
+    1156675.647730498,
+    1559277.7681980869,
+    2057565.549455025
+  ],
+  "mean_true_r_e_diag": [
+    1150000.0,
+    1550000.0,
+    2050000.0
+  ],
+  "mean_abs_r_e_error": 7839.655127869996,
+  "mean_relative_r_e_error": 0.0051603599670901265,
+  "mean_abs_param_error": 7839.655127869996,
+  "mean_relative_param_error": 0.0051603599670901265
+}

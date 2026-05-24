@@ -1,0 +1,253 @@
+{
+  "task": "R",
+  "summaries": [
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.45012025368756,
+      "median_terminal_distance": 116.18215228052658,
+      "mean_min_distance": 116.45012025368756,
+      "mean_pursuer_fuel": 218.95387117778148,
+      "mean_evader_fuel": 121.3162040734894,
+      "mean_log_param_mse": 1.6029098469904632e-17,
+      "mean_pred_r_e": 1583333.3331088598,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1150000.0069413928,
+        1549999.9993265793,
+        2049999.9930586072
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 0.0048520683000485105,
+      "mean_relative_r_e_error": 3.2855010080637117e-09,
+      "mean_abs_param_error": 0.0048520683000485105,
+      "mean_relative_param_error": 3.2855010080637117e-09,
+      "mode": "fixed",
+      "std_terminal_distance": 2.0605667185487544,
+      "std_min_distance": 2.0605667185487544,
+      "label": "fixed",
+      "algorithm_source": "TD3"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.45950611970004,
+      "median_terminal_distance": 116.2363758878072,
+      "mean_min_distance": 116.45950611970004,
+      "mean_pursuer_fuel": 218.81357667079416,
+      "mean_evader_fuel": 121.27372261603885,
+      "mean_log_param_mse": 2.290836304048039e-05,
+      "mean_pred_r_e": 1586518.585010916,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1144184.9815617467,
+        1558972.3653583832,
+        2056398.4081126172
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 7061.9306364178965,
+      "mean_relative_r_e_error": 0.004655445091111888,
+      "mean_abs_param_error": 7061.9306364178965,
+      "mean_relative_param_error": 0.004655445091111888,
+      "mode": "dqn",
+      "std_terminal_distance": 2.002193542531882,
+      "std_min_distance": 2.002193542531882,
+      "label": "dqn",
+      "algorithm_source": "DQN"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 118.1635038404371,
+      "median_terminal_distance": 118.1397676032396,
+      "mean_min_distance": 118.1635038404371,
+      "mean_pursuer_fuel": 223.9766504355213,
+      "mean_evader_fuel": 129.00606325560258,
+      "mean_log_param_mse": 0.030898753932192106,
+      "mean_pred_r_e": 1614528.2114593978,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1508909.8237943298,
+        1548081.8740867793,
+        1786592.936497084
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 208078.33773682214,
+      "mean_relative_r_e_error": 0.1472747500099977,
+      "mean_abs_param_error": 208078.33773682214,
+      "mean_relative_param_error": 0.1472747500099977,
+      "mode": "ppo",
+      "std_terminal_distance": 1.1729216436161687,
+      "std_min_distance": 1.1729216436161687,
+      "label": "ppo",
+      "algorithm_source": "PPO"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.69998499723708,
+      "median_terminal_distance": 116.6030627339112,
+      "mean_min_distance": 116.69998499723708,
+      "mean_pursuer_fuel": 217.31357388676983,
+      "mean_evader_fuel": 118.94864164615934,
+      "mean_log_param_mse": 3.751200855646811e-05,
+      "mean_pred_r_e": 1592301.2717945203,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1156557.854308954,
+        1559608.7800590713,
+        2060737.181015536
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 9112.624236184434,
+      "mean_relative_r_e_error": 0.00578369316849251,
+      "mean_abs_param_error": 9112.624236184434,
+      "mean_relative_param_error": 0.00578369316849251,
+      "mode": "td3",
+      "std_terminal_distance": 1.9854993455310552,
+      "std_min_distance": 1.9854993455310552,
+      "label": "td3",
+      "algorithm_source": "TD3"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 118.07865276077725,
+      "median_terminal_distance": 118.2430024966514,
+      "mean_min_distance": 118.07865276077725,
+      "mean_pursuer_fuel": 222.20055522219727,
+      "mean_evader_fuel": 127.57671552935142,
+      "mean_log_param_mse": 0.05696983068957449,
+      "mean_pred_r_e": 1599801.7544053996,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1598608.8322649992,
+        1600684.9915001476,
+        1600111.4394510519
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 316394.12810469855,
+      "mean_relative_r_e_error": 0.21408415522750632,
+      "mean_abs_param_error": 316394.12810469855,
+      "mean_relative_param_error": 0.21408415522750632,
+      "mode": "lms_inverse",
+      "std_terminal_distance": 1.0925486460317764,
+      "std_min_distance": 1.0925486460317764,
+      "label": "lms_inverse",
+      "algorithm_source": "TD3"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 114.27479595675298,
+      "median_terminal_distance": 115.83509970578416,
+      "mean_min_distance": 114.27479595675298,
+      "mean_pursuer_fuel": 204.347036991002,
+      "mean_evader_fuel": 118.95955173958146,
+      "mean_log_param_mse": 0.047110248879117946,
+      "mean_pred_r_e": 1409190.3463560438,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1234898.7672260096,
+        1469235.2793877246,
+        1523436.9924543973
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 252965.06005383085,
+      "mean_relative_r_e_error": 0.14276408314135514,
+      "mean_abs_param_error": 252965.06005383085,
+      "mean_relative_param_error": 0.14276408314135514,
+      "mode": "mle_grid",
+      "std_terminal_distance": 5.096219257360981,
+      "std_min_distance": 5.096219257360981,
+      "label": "mle_grid",
+      "algorithm_source": "TD3"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.06477024605773,
+      "median_terminal_distance": 116.11846736877501,
+      "mean_min_distance": 116.06477024605773,
+      "mean_pursuer_fuel": 231.4177555287099,
+      "mean_evader_fuel": 138.37775950074948,
+      "mean_log_param_mse": 0.17810003961508739,
+      "mean_pred_r_e": 1279415.4268612643,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1083308.2217430843,
+        1304837.4538015698,
+        1450100.60503914
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 493326.95758252154,
+      "mean_relative_r_e_error": 0.2964509578705685,
+      "mean_abs_param_error": 493326.95758252154,
+      "mean_relative_param_error": 0.2964509578705685,
+      "mode": "svsf_proxy",
+      "std_terminal_distance": 2.083455904416257,
+      "std_min_distance": 2.083455904416257,
+      "label": "svsf_proxy",
+      "algorithm_source": "TD3"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 118.18512445318488,
+      "median_terminal_distance": 118.35457958210323,
+      "mean_min_distance": 118.18512445318488,
+      "mean_pursuer_fuel": 221.59825004254495,
+      "mean_evader_fuel": 126.93029932709999,
+      "mean_log_param_mse": 0.05716343857683425,
+      "mean_pred_r_e": 1600000.0,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1600000.0,
+        1600000.0,
+        1600000.0
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 316666.6666666667,
+      "mean_relative_r_e_error": 0.21435820248805573,
+      "mean_abs_param_error": 316666.6666666667,
+      "mean_relative_param_error": 0.21435820248805573,
+      "mode": "zero",
+      "std_terminal_distance": 1.2903258989478457,
+      "std_min_distance": 1.2903258989478457,
+      "label": "zero",
+      "algorithm_source": "TD3"
+    }
+  ]
+}

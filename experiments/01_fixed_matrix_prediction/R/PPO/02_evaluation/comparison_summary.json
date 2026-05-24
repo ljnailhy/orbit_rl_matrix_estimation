@@ -1,0 +1,294 @@
+{
+  "env_config": {
+    "dynamics_model": "hcw",
+    "dt": 5.0,
+    "horizon_steps": 700,
+    "mean_motion": 0.00113,
+    "max_accel_p": 0.18,
+    "max_accel_e": 0.18,
+    "pursuer_control_weight": 1000000.0,
+    "fixed_q_diag": [
+      6.0,
+      6.0,
+      4.0,
+      0.8,
+      0.8,
+      0.6
+    ],
+    "fixed_s_diag": [
+      30.0,
+      30.0,
+      20.0,
+      3.0,
+      3.0,
+      2.0
+    ],
+    "evader_compensation_gain": 0.85,
+    "pursuer_guidance_gain": 1.05,
+    "pursuer_guidance_position_gain": 1.6e-05,
+    "pursuer_guidance_velocity_gain": 0.03,
+    "evader_far_activity": 0.0,
+    "evader_activation_distance": 1800.0,
+    "evader_activation_width": 350.0,
+    "evader_nominal_accel": 0.012,
+    "evader_escape_gain": 0.25,
+    "evader_escape_velocity_gain": 0.02,
+    "q_min": 0.2,
+    "q_max": 10.0,
+    "s_min": 1.0,
+    "s_max": 60.0,
+    "estimate_target": "R",
+    "estimate_diag_r_e": true,
+    "fixed_r_e_scalar": 1400000.0,
+    "fixed_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "r_e_min": 1000000.0,
+    "r_e_max": 2200000.0,
+    "intercept_radius": 120.0,
+    "initial_position_scale": 1800.0,
+    "initial_velocity_scale": 0.025,
+    "initial_layout": "opposed",
+    "pursuer_initial_position": [
+      3200.0,
+      -1800.0,
+      -300.0
+    ],
+    "evader_initial_position": [
+      -900.0,
+      1300.0,
+      900.0
+    ],
+    "initial_position_jitter": 60.0,
+    "initial_closing_speed": 0.16,
+    "initial_tangential_speed": 0.04,
+    "history_len": 4,
+    "process_noise_std": 0.0,
+    "obs_noise_std": 0.0,
+    "process_position_noise_std": 0.02,
+    "process_velocity_noise_std": 1e-05,
+    "obs_position_noise_std": 15.0,
+    "obs_velocity_noise_std": 0.002,
+    "identification_weight": 80.0,
+    "terminal_identification_multiplier": 0.4,
+    "fuel_weight": 0.004,
+    "terminal_bonus": 30.0,
+    "distance_scale": 2500.0,
+    "velocity_scale": 1.0,
+    "riccati_planning_steps": 2,
+    "use_fixed_evader_type": true,
+    "enable_mode_switching": false,
+    "mode_switch_distances": [
+      1350.0,
+      620.0
+    ],
+    "mode_r_e_diags": [
+      [
+        1900000.0,
+        1700000.0,
+        2100000.0
+      ],
+      [
+        1350000.0,
+        1450000.0,
+        1800000.0
+      ],
+      [
+        950000.0,
+        1200000.0,
+        1550000.0
+      ]
+    ],
+    "mode_q_scales": [
+      0.8,
+      1.0,
+      1.25
+    ],
+    "mode_s_scales": [
+      0.8,
+      1.0,
+      1.3
+    ]
+  },
+  "model": "D:\\bishe\\one_to_one_orbit_rl_matrix_estimation\\experiments\\01_fixed_matrix_prediction\\R\\PPO\\01_model_and_training\\ppo_intent.pt",
+  "episodes": 24,
+  "seed": 123,
+  "summaries": [
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.45012025368756,
+      "median_terminal_distance": 116.18215228052658,
+      "mean_min_distance": 116.45012025368756,
+      "mean_pursuer_fuel": 218.95387117778148,
+      "mean_evader_fuel": 121.3162040734894,
+      "mean_log_param_mse": 1.6029098469904632e-17,
+      "mean_pred_r_e": 1583333.3331088598,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1150000.0069413928,
+        1549999.9993265793,
+        2049999.9930586072
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 0.0048520683000485105,
+      "mean_relative_r_e_error": 3.2855010080637117e-09,
+      "mean_abs_param_error": 0.0048520683000485105,
+      "mean_relative_param_error": 3.2855010080637117e-09,
+      "mode": "fixed",
+      "std_terminal_distance": 2.0605667185487544,
+      "std_min_distance": 2.0605667185487544
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 118.1635038404371,
+      "median_terminal_distance": 118.1397676032396,
+      "mean_min_distance": 118.1635038404371,
+      "mean_pursuer_fuel": 223.9766504355213,
+      "mean_evader_fuel": 129.00606325560258,
+      "mean_log_param_mse": 0.030898753932192106,
+      "mean_pred_r_e": 1614528.2114593978,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1508909.8237943298,
+        1548081.8740867793,
+        1786592.936497084
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 208078.33773682214,
+      "mean_relative_r_e_error": 0.1472747500099977,
+      "mean_abs_param_error": 208078.33773682214,
+      "mean_relative_param_error": 0.1472747500099977,
+      "mode": "ppo",
+      "std_terminal_distance": 1.1729216436161687,
+      "std_min_distance": 1.1729216436161687
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 118.07552705266522,
+      "median_terminal_distance": 118.1993871059479,
+      "mean_min_distance": 118.07552705266522,
+      "mean_pursuer_fuel": 222.20063711239882,
+      "mean_evader_fuel": 127.57709411603021,
+      "mean_log_param_mse": 0.056968991416738425,
+      "mean_pred_r_e": 1599792.7726360222,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1598643.8424560826,
+        1600581.6587715792,
+        1600152.8166804053
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 316357.561515752,
+      "mean_relative_r_e_error": 0.21406535301204135,
+      "mean_abs_param_error": 316357.561515752,
+      "mean_relative_param_error": 0.21406535301204135,
+      "mode": "lms_inverse",
+      "std_terminal_distance": 1.1062735830603385,
+      "std_min_distance": 1.1062735830603385
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.33219392277385,
+      "median_terminal_distance": 116.26709459484148,
+      "mean_min_distance": 116.33219392277385,
+      "mean_pursuer_fuel": 209.6018945213134,
+      "mean_evader_fuel": 123.2978702381131,
+      "mean_log_param_mse": 0.05365664629471769,
+      "mean_pred_r_e": 1394490.5471655105,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1205216.7271307053,
+        1454534.161324216,
+        1523720.7530416113
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 247179.8477771933,
+      "mean_relative_r_e_error": 0.1368889625657099,
+      "mean_abs_param_error": 247179.8477771933,
+      "mean_relative_param_error": 0.1368889625657099,
+      "mode": "mle_grid",
+      "std_terminal_distance": 1.8690557832638686,
+      "std_min_distance": 1.8690557832638686
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 115.35924213327361,
+      "median_terminal_distance": 115.06289593861655,
+      "mean_min_distance": 115.35924213327361,
+      "mean_pursuer_fuel": 223.98248397449893,
+      "mean_evader_fuel": 131.30652065519266,
+      "mean_log_param_mse": 0.17462913695845086,
+      "mean_pred_r_e": 1303580.938290864,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1150301.8151174202,
+        1210407.4647740973,
+        1550033.534981076
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 485106.7404984308,
+      "mean_relative_r_e_error": 0.29916020289902306,
+      "mean_abs_param_error": 485106.7404984308,
+      "mean_relative_param_error": 0.29916020289902306,
+      "mode": "svsf_proxy",
+      "std_terminal_distance": 2.2489633623176455,
+      "std_min_distance": 2.2489633623176455
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 118.18512445318488,
+      "median_terminal_distance": 118.35457958210323,
+      "mean_min_distance": 118.18512445318488,
+      "mean_pursuer_fuel": 221.59825004254495,
+      "mean_evader_fuel": 126.93029932709999,
+      "mean_log_param_mse": 0.05716343857683425,
+      "mean_pred_r_e": 1600000.0,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1600000.0,
+        1600000.0,
+        1600000.0
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 316666.6666666667,
+      "mean_relative_r_e_error": 0.21435820248805573,
+      "mean_abs_param_error": 316666.6666666667,
+      "mean_relative_param_error": 0.21435820248805573,
+      "mode": "zero",
+      "std_terminal_distance": 1.2903258989478457,
+      "std_min_distance": 1.2903258989478457
+    }
+  ]
+}

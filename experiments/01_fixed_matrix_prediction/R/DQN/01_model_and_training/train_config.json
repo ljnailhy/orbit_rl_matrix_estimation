@@ -1,0 +1,183 @@
+{
+  "env_config": {
+    "dynamics_model": "hcw",
+    "dt": 5.0,
+    "horizon_steps": 700,
+    "mean_motion": 0.00113,
+    "max_accel_p": 0.18,
+    "max_accel_e": 0.18,
+    "pursuer_control_weight": 1000000.0,
+    "fixed_q_diag": [
+      6.0,
+      6.0,
+      4.0,
+      0.8,
+      0.8,
+      0.6
+    ],
+    "fixed_s_diag": [
+      30.0,
+      30.0,
+      20.0,
+      3.0,
+      3.0,
+      2.0
+    ],
+    "evader_compensation_gain": 0.85,
+    "pursuer_guidance_gain": 1.05,
+    "pursuer_guidance_position_gain": 1.6e-05,
+    "pursuer_guidance_velocity_gain": 0.03,
+    "evader_far_activity": 0.0,
+    "evader_activation_distance": 1800.0,
+    "evader_activation_width": 350.0,
+    "evader_nominal_accel": 0.012,
+    "evader_escape_gain": 0.25,
+    "evader_escape_velocity_gain": 0.02,
+    "q_min": 0.2,
+    "q_max": 10.0,
+    "s_min": 1.0,
+    "s_max": 60.0,
+    "estimate_target": "R",
+    "estimate_diag_r_e": true,
+    "fixed_r_e_scalar": 1400000.0,
+    "fixed_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "r_e_min": 1000000.0,
+    "r_e_max": 2200000.0,
+    "intercept_radius": 120.0,
+    "initial_position_scale": 1800.0,
+    "initial_velocity_scale": 0.025,
+    "initial_layout": "opposed",
+    "pursuer_initial_position": [
+      3200.0,
+      -1800.0,
+      -300.0
+    ],
+    "evader_initial_position": [
+      -900.0,
+      1300.0,
+      900.0
+    ],
+    "initial_position_jitter": 60.0,
+    "initial_closing_speed": 0.16,
+    "initial_tangential_speed": 0.04,
+    "history_len": 4,
+    "process_noise_std": 0.0,
+    "obs_noise_std": 0.0,
+    "process_position_noise_std": 0.02,
+    "process_velocity_noise_std": 1e-05,
+    "obs_position_noise_std": 15.0,
+    "obs_velocity_noise_std": 0.002,
+    "identification_weight": 80.0,
+    "terminal_identification_multiplier": 0.4,
+    "fuel_weight": 0.004,
+    "terminal_bonus": 30.0,
+    "distance_scale": 2500.0,
+    "velocity_scale": 1.0,
+    "riccati_planning_steps": 2,
+    "use_fixed_evader_type": true,
+    "enable_mode_switching": false,
+    "mode_switch_distances": [
+      1350.0,
+      620.0
+    ],
+    "mode_r_e_diags": [
+      [
+        1900000.0,
+        1700000.0,
+        2100000.0
+      ],
+      [
+        1350000.0,
+        1450000.0,
+        1800000.0
+      ],
+      [
+        950000.0,
+        1200000.0,
+        1550000.0
+      ]
+    ],
+    "mode_q_scales": [
+      0.8,
+      1.0,
+      1.25
+    ],
+    "mode_s_scales": [
+      0.8,
+      1.0,
+      1.3
+    ]
+  },
+  "args": {
+    "episodes": 120,
+    "seed": 201,
+    "output_dir": "D:\\bishe\\one_to_one_orbit_rl_matrix_estimation\\experiments\\01_fixed_matrix_prediction\\R\\DQN\\01_model_and_training",
+    "epsilon_start": 0.38,
+    "epsilon_end": 0.02,
+    "candidate_noise": 0.16,
+    "include_oracle_candidate": false,
+    "dqn_relative_error_weight": 700.0,
+    "device": null,
+    "dt": 5.0,
+    "horizon_steps": 700,
+    "mean_motion": 0.00113,
+    "dynamics_model": "hcw",
+    "estimate_target": "R",
+    "scalar_r_e": false,
+    "fixed_r_e": 1400000.0,
+    "fixed_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "r_e_min": 1000000.0,
+    "r_e_max": 2200000.0,
+    "pursuer_control_weight": 1000000.0,
+    "max_accel_p": 0.18,
+    "max_accel_e": 0.18,
+    "initial_position_scale": 1800.0,
+    "initial_velocity_scale": 0.025,
+    "initial_layout": "opposed",
+    "pursuer_initial_position": [
+      3200.0,
+      -1800.0,
+      -300.0
+    ],
+    "evader_initial_position": [
+      -900.0,
+      1300.0,
+      900.0
+    ],
+    "initial_position_jitter": 60.0,
+    "initial_closing_speed": 0.16,
+    "initial_tangential_speed": 0.04,
+    "intercept_radius": 120.0,
+    "riccati_planning_steps": 2,
+    "identification_weight": 80.0,
+    "terminal_identification_multiplier": 0.4,
+    "fuel_weight": 0.004,
+    "evader_compensation_gain": 0.85,
+    "pursuer_guidance_gain": 1.05,
+    "pursuer_guidance_position_gain": 1.6e-05,
+    "pursuer_guidance_velocity_gain": 0.03,
+    "evader_far_activity": 0.0,
+    "evader_activation_distance": 1800.0,
+    "evader_activation_width": 350.0,
+    "evader_nominal_accel": 0.012,
+    "evader_escape_gain": 0.25,
+    "evader_escape_velocity_gain": 0.02,
+    "process_position_noise_std": 0.02,
+    "process_velocity_noise_std": 1e-05,
+    "obs_position_noise_std": 15.0,
+    "obs_velocity_noise_std": 0.002,
+    "enable_mode_switching": false,
+    "mode_switch_distances": [
+      1350.0,
+      620.0
+    ]
+  }
+}

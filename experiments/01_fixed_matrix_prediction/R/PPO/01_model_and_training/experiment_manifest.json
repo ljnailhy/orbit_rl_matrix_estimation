@@ -1,0 +1,9 @@
+{
+  "group": "01_fixed_matrix_prediction",
+  "target": "R",
+  "algorithm": "PPO",
+  "orbit": "LEO",
+  "mode_switching": false,
+  "noise_level": "normal",
+  "seed": 202
+}

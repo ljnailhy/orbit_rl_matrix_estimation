@@ -1,0 +1,33 @@
+{
+  "steps": 263,
+  "total_time_s": 1315.0,
+  "intercepted": true,
+  "initial_distance_m": 5271.039149992494,
+  "terminal_distance_m": 116.69065068212086,
+  "min_distance_m": 116.69065068212086,
+  "pursuer_fuel": 218.967303157659,
+  "evader_fuel": 121.69184449780003,
+  "initial_pursuer_position_m": [
+    3187.2731354496354,
+    -1883.2030432872448,
+    -289.8406435500004
+  ],
+  "initial_evader_position_m": [
+    -881.1604557090212,
+    1280.1909203924681,
+    816.7941045219268
+  ],
+  "final_pursuer_position_m": [
+    -1421.6850037738254,
+    17566.195432400436,
+    3944.053578573801
+  ],
+  "final_evader_position_m": [
+    -1513.0069844465738,
+    17636.273703534327,
+    3963.185743049047
+  ],
+  "evader_alert_trigger_step": 44,
+  "evader_alert_trigger_time_s": 220.0,
+  "mode_switches": []
+}

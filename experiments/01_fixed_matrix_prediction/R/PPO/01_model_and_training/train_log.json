@@ -1,0 +1,2612 @@
+[
+  {
+    "episode": 1,
+    "return": -2403.303904317053,
+    "length": 334,
+    "distance": 118.08139801795242,
+    "intercepted": true,
+    "pursuer_fuel": 280.917191716962,
+    "evader_fuel": 186.93849789000993,
+    "pred_r_e": 1536863.1329423117,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1235355.7425690389,
+      1597941.236082079,
+      1777292.420175818
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 135334.85282509992,
+    "param_error": 135334.85282509992,
+    "relative_param_error": 0.07939343409737637,
+    "param_mse_log": 0.008810402666122525,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 2,
+    "return": -2957.2015713585324,
+    "length": 291,
+    "distance": 119.91436125744579,
+    "intercepted": true,
+    "pursuer_fuel": 242.22547181713995,
+    "evader_fuel": 146.59464468206906,
+    "pred_r_e": 1625844.3881780815,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1614192.7621324975,
+      1513093.7639307133,
+      1750246.638471034
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 266950.78657691675,
+    "param_error": 266950.78657691675,
+    "relative_param_error": 0.19122583565465845,
+    "param_mse_log": 0.04684717771009809,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 3,
+    "return": -3528.42577514798,
+    "length": 332,
+    "distance": 118.66172349111372,
+    "intercepted": true,
+    "pursuer_fuel": 279.38962561963393,
+    "evader_fuel": 185.69460331035188,
+    "pred_r_e": 1674303.8412355438,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1651741.8295063474,
+      1695678.4287351212,
+      1675491.2654651632
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 340642.9975921018,
+    "param_error": 340642.9975921018,
+    "relative_param_error": 0.23765683789396128,
+    "param_mse_log": 0.059952993235678174,
+    "policy_loss": 0.0053206074905271334,
+    "value_loss": 26607.566324869793,
+    "entropy": 3.0644618570804596,
+    "approx_kl": 0.04299891311287259
+  },
+  {
+    "episode": 4,
+    "return": -2940.045901434917,
+    "length": 282,
+    "distance": 118.47965417936922,
+    "intercepted": true,
+    "pursuer_fuel": 233.48466192598403,
+    "evader_fuel": 134.24731024640226,
+    "pred_r_e": 1701151.2085877731,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1643506.1571136068,
+      1412535.943717091,
+      2047411.5249326215
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 211186.22948796474,
+    "param_error": 211186.22948796474,
+    "relative_param_error": 0.1730283158278243,
+    "param_mse_log": 0.04537501465316967,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 5,
+    "return": -4829.424977780806,
+    "length": 288,
+    "distance": 119.48067148524177,
+    "intercepted": true,
+    "pursuer_fuel": 239.58718504188542,
+    "evader_fuel": 142.9111319273236,
+    "pred_r_e": 1594598.4277549796,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1917553.930291157,
+      1404017.580685513,
+      1462223.7722882684
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 500437.52577245847,
+    "param_error": 500437.52577245847,
+    "relative_param_error": 0.3494468391138066,
+    "param_mse_log": 0.128454762994827,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 6,
+    "return": -3307.1941537215416,
+    "length": 292,
+    "distance": 119.05415904188577,
+    "intercepted": true,
+    "pursuer_fuel": 242.49347651195126,
+    "evader_fuel": 146.5493483997892,
+    "pred_r_e": 1341811.036477671,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1302662.426726922,
+      1274004.6608117712,
+      1448766.02189432
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 343297.2480069436,
+    "param_error": 343297.2480069436,
+    "relative_param_error": 0.20136543760220013,
+    "param_mse_log": 0.05816198191945297,
+    "policy_loss": 0.0022433813428506255,
+    "value_loss": 144794.31477864584,
+    "entropy": 3.072050263484319,
+    "approx_kl": 0.006096450825377057
+  },
+  {
+    "episode": 7,
+    "return": -3400.0567221923015,
+    "length": 301,
+    "distance": 118.5356080030996,
+    "intercepted": true,
+    "pursuer_fuel": 252.7652762499777,
+    "evader_fuel": 157.99449638704073,
+    "pred_r_e": 1485491.865521948,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1558646.015159332,
+      1352395.0635279722,
+      1545434.5178785403
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 370272.14458427316,
+    "param_error": 370272.14458427316,
+    "relative_param_error": 0.2429869734234675,
+    "param_mse_log": 0.06362484425357767,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 8,
+    "return": -4517.389227786413,
+    "length": 306,
+    "distance": 119.80751024653759,
+    "intercepted": true,
+    "pursuer_fuel": 255.5737261535546,
+    "evader_fuel": 159.89632934783893,
+    "pred_r_e": 1359263.8822873265,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1506946.636543837,
+      1313146.4912469764,
+      1257698.5190711662
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 462033.87540856475,
+    "param_error": 462033.87540856475,
+    "relative_param_error": 0.2832285407367419,
+    "param_mse_log": 0.11308709486219032,
+    "policy_loss": -0.003459542873315513,
+    "value_loss": 56855.916178385414,
+    "entropy": 3.067945967117945,
+    "approx_kl": 0.009993327412909517
+  },
+  {
+    "episode": 9,
+    "return": -4845.783309507868,
+    "length": 336,
+    "distance": 119.11113311751943,
+    "intercepted": true,
+    "pursuer_fuel": 282.27538764243917,
+    "evader_fuel": 188.15593991000893,
+    "pred_r_e": 1680150.4255932693,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1688289.3066374823,
+      1954500.1220957409,
+      1397661.8480465855
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 531709.1935622125,
+    "param_error": 531709.1935622125,
+    "relative_param_error": 0.34908640377092287,
+    "param_mse_log": 0.11596919517513656,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 10,
+    "return": -3466.37779965101,
+    "length": 309,
+    "distance": 119.33867817010774,
+    "intercepted": true,
+    "pursuer_fuel": 257.7873007330507,
+    "evader_fuel": 164.06453667804206,
+    "pred_r_e": 1445603.1259784903,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1496026.706785519,
+      1281634.4378955315,
+      1559148.233254421
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 368414.6785451888,
+    "param_error": 368414.6785451888,
+    "relative_param_error": 0.23782391568398864,
+    "param_mse_log": 0.06008420676601713,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 11,
+    "return": -2751.8636911481312,
+    "length": 294,
+    "distance": 119.68228696935567,
+    "intercepted": true,
+    "pursuer_fuel": 242.9172873571807,
+    "evader_fuel": 146.83537265045157,
+    "pred_r_e": 1428616.9568317665,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1293486.0600798125,
+      1413677.367673815,
+      1578687.4427416723
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 250373.74988810843,
+    "param_error": 250373.74988810843,
+    "relative_param_error": 0.14754304563797122,
+    "param_mse_log": 0.030183151193032276,
+    "policy_loss": -0.00909078245361646,
+    "value_loss": 189537.138671875,
+    "entropy": 3.064829428990682,
+    "approx_kl": 0.017681938557264704
+  },
+  {
+    "episode": 12,
+    "return": -3901.8821016547968,
+    "length": 291,
+    "distance": 119.98693340931119,
+    "intercepted": true,
+    "pursuer_fuel": 241.67678184743568,
+    "evader_fuel": 145.22151509520373,
+    "pred_r_e": 1549766.5500495632,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1723068.052376271,
+      1217527.3125059926,
+      1708704.2852664269
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 415612.1515346172,
+    "param_error": 415612.1515346172,
+    "relative_param_error": 0.2931014227031385,
+    "param_mse_log": 0.08498212183163197,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 13,
+    "return": -4174.912095560911,
+    "length": 318,
+    "distance": 119.46100964965599,
+    "intercepted": true,
+    "pursuer_fuel": 265.63472416965146,
+    "evader_fuel": 171.1445162714866,
+    "pred_r_e": 1699910.5929717019,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1882676.2926744139,
+      1444967.0521689644,
+      1772088.434071727
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 371873.6021445741,
+    "param_error": 371873.6021445741,
+    "relative_param_error": 0.2801465431306412,
+    "param_mse_log": 0.0897096344718933,
+    "policy_loss": -0.0025451562056938806,
+    "value_loss": 61052.55135091146,
+    "entropy": 3.063666691382726,
+    "approx_kl": 0.00809242578300958
+  },
+  {
+    "episode": 14,
+    "return": -3185.197005098281,
+    "length": 308,
+    "distance": 119.05229770932857,
+    "intercepted": true,
+    "pursuer_fuel": 255.56562225600513,
+    "evader_fuel": 161.4979481903981,
+    "pred_r_e": 1658596.4500483545,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1629713.7178288344,
+      1564375.990166699,
+      1781699.64214953
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 254130.02194866785,
+    "param_error": 254130.02194866785,
+    "relative_param_error": 0.18576513967890876,
+    "param_mse_log": 0.04710433775358419,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 15,
+    "return": -3160.1959072075165,
+    "length": 345,
+    "distance": 119.85068004505315,
+    "intercepted": true,
+    "pursuer_fuel": 290.66913178166914,
+    "evader_fuel": 196.66777898623093,
+    "pred_r_e": 1659503.671423016,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1522642.5472544506,
+      1705679.702757134,
+      1750188.7642574636
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 276044.4952513737,
+    "param_error": 276044.4952513737,
+    "relative_param_error": 0.19024163293647878,
+    "param_mse_log": 0.03764839174914282,
+    "policy_loss": -0.005170095091064771,
+    "value_loss": 72860.24788411458,
+    "entropy": 3.0603284537792206,
+    "approx_kl": 0.0071089477084266646
+  },
+  {
+    "episode": 16,
+    "return": -2382.7479906080052,
+    "length": 287,
+    "distance": 119.98224676330496,
+    "intercepted": true,
+    "pursuer_fuel": 239.3886921717832,
+    "evader_fuel": 144.70716355490103,
+    "pred_r_e": 1656399.3704141753,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1392943.6650197543,
+      1691712.6038563552,
+      1884541.8423664172
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 183371.4755032308,
+    "param_error": 183371.4755032308,
+    "relative_param_error": 0.1277980478841025,
+    "param_mse_log": 0.017156159563255054,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 17,
+    "return": -3665.9657415872584,
+    "length": 385,
+    "distance": 119.06646707210791,
+    "intercepted": true,
+    "pursuer_fuel": 326.28230017190356,
+    "evader_fuel": 233.86387800718322,
+    "pred_r_e": 1595606.3511746682,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1464826.4851728631,
+      1736531.6128999218,
+      1585460.9554512196
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 321965.71420718846,
+    "param_error": 321965.71420718846,
+    "relative_param_error": 0.20690318301978716,
+    "param_mse_log": 0.045831840136987344,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 18,
+    "return": -3326.2811099414566,
+    "length": 380,
+    "distance": 117.99964973541613,
+    "intercepted": true,
+    "pursuer_fuel": 322.31452578407385,
+    "evader_fuel": 228.7152818635796,
+    "pred_r_e": 1625198.3267999862,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1528751.093487452,
+      1553201.4339004843,
+      1793642.4530120217
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 212770.02479197155,
+    "param_error": 212770.02479197155,
+    "relative_param_error": 0.15215556003902822,
+    "param_mse_log": 0.0329662786775048,
+    "policy_loss": -0.003671483874010543,
+    "value_loss": 34383.92586263021,
+    "entropy": 3.0573056737581887,
+    "approx_kl": 0.004984129414272805
+  },
+  {
+    "episode": 19,
+    "return": -3592.17117780071,
+    "length": 347,
+    "distance": 119.55069632236649,
+    "intercepted": true,
+    "pursuer_fuel": 291.46840110044667,
+    "evader_fuel": 197.77644965743724,
+    "pred_r_e": 1630374.5460655459,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1602161.287854137,
+      1680903.0205226587,
+      1608059.3298198427
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 341668.32618565095,
+    "param_error": 341668.32618565095,
+    "relative_param_error": 0.2310727016394548,
+    "param_mse_log": 0.05849462190222492,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 20,
+    "return": -4118.560113844193,
+    "length": 309,
+    "distance": 119.95978855787611,
+    "intercepted": true,
+    "pursuer_fuel": 257.2481916046541,
+    "evader_fuel": 162.47154780328802,
+    "pred_r_e": 1741696.4342839979,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1902228.5465204194,
+      1509585.7111947949,
+      1813275.04513678
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 343122.59672961483,
+    "param_error": 343122.59672961483,
+    "relative_param_error": 0.2652203673447217,
+    "param_mse_log": 0.08967646259034005,
+    "policy_loss": -0.0027309020903582373,
+    "value_loss": 38081.932779947914,
+    "entropy": 3.0578221678733826,
+    "approx_kl": 0.024887686343087505
+  },
+  {
+    "episode": 21,
+    "return": -3693.2827411259022,
+    "length": 341,
+    "distance": 118.70278748390707,
+    "intercepted": true,
+    "pursuer_fuel": 286.32742436312645,
+    "evader_fuel": 191.12701788826897,
+    "pred_r_e": 1612457.5413292057,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1663003.1167311263,
+      1498502.178185879,
+      1675867.329070612
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 312877.8698248784,
+    "param_error": 312877.8698248784,
+    "relative_param_error": 0.22060593660329794,
+    "param_mse_log": 0.059269185396449535,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 22,
+    "return": -3772.0683937545564,
+    "length": 278,
+    "distance": 119.82804589352553,
+    "intercepted": true,
+    "pursuer_fuel": 229.94057428128662,
+    "evader_fuel": 132.6463955469691,
+    "pred_r_e": 1650671.204557216,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1814584.320441593,
+      1429859.5959596394,
+      1707569.697270416
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 375718.34240384586,
+    "param_error": 375718.34240384586,
+    "relative_param_error": 0.27414950641113767,
+    "param_mse_log": 0.08264520091887774,
+    "policy_loss": 0.0045000861864537,
+    "value_loss": 79922.55045572917,
+    "entropy": 3.0620119074980416,
+    "approx_kl": 0.028867525766448427
+  },
+  {
+    "episode": 23,
+    "return": -3735.6777539589834,
+    "length": 300,
+    "distance": 119.83407714110906,
+    "intercepted": true,
+    "pursuer_fuel": 247.96425113399135,
+    "evader_fuel": 152.31525899234418,
+    "pred_r_e": 1791223.8511999033,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1743740.42040224,
+      1854798.1146588798,
+      1775133.0185385891
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 391135.1721741769,
+    "param_error": 391135.1721741769,
+    "relative_param_error": 0.282340472351237,
+    "param_mse_log": 0.07541155849098223,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 24,
+    "return": -4225.291708903884,
+    "length": 291,
+    "distance": 119.12129149019398,
+    "intercepted": true,
+    "pursuer_fuel": 240.6648355732092,
+    "evader_fuel": 144.79549969146453,
+    "pred_r_e": 1699280.96203259,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1813496.5640004603,
+      1723070.0736081547,
+      1561276.248489155
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 441763.46303982,
+    "param_error": 441763.46303982,
+    "relative_param_error": 0.309004491974665,
+    "param_mse_log": 0.09761578325059266,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 25,
+    "return": -4242.72446050006,
+    "length": 303,
+    "distance": 119.54597670261118,
+    "intercepted": true,
+    "pursuer_fuel": 251.40649350904474,
+    "evader_fuel": 156.93722532821567,
+    "pred_r_e": 1637234.3238808988,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1824792.6174156328,
+      1542212.6155877407,
+      1544697.7386393228
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 395960.75439618976,
+    "param_error": 395960.75439618976,
+    "relative_param_error": 0.2794297386711804,
+    "param_mse_log": 0.09776395258093129,
+    "policy_loss": -0.0010066942777484655,
+    "value_loss": 140027.11881510416,
+    "entropy": 3.0637305676937103,
+    "approx_kl": 0.00584124573894466
+  },
+  {
+    "episode": 26,
+    "return": -4096.400241441434,
+    "length": 300,
+    "distance": 119.86106197310752,
+    "intercepted": true,
+    "pursuer_fuel": 250.3875183457202,
+    "evader_fuel": 155.69480312559392,
+    "pred_r_e": 1519389.2822635018,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1543932.1732451129,
+      1671850.4404786145,
+      1342385.233066778
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 407799.1268856498,
+    "param_error": 407799.1268856498,
+    "relative_param_error": 0.2554469461200833,
+    "param_mse_log": 0.09058642185618865,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 27,
+    "return": -3149.382145930242,
+    "length": 302,
+    "distance": 118.7502615320702,
+    "intercepted": true,
+    "pursuer_fuel": 250.6340890252908,
+    "evader_fuel": 155.83168838482652,
+    "pred_r_e": 1724634.0495849538,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1669440.1958249263,
+      1569873.7586327465,
+      1934588.194297189
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 218241.92005349463,
+    "param_error": 218241.92005349463,
+    "relative_param_error": 0.1736024494578651,
+    "param_mse_log": 0.04748165149317927,
+    "policy_loss": 0.0010345487389713526,
+    "value_loss": 114367.51497395833,
+    "entropy": 3.0644829173882804,
+    "approx_kl": 0.01789178136580934
+  },
+  {
+    "episode": 28,
+    "return": -4362.862437985857,
+    "length": 308,
+    "distance": 119.99016272778088,
+    "intercepted": true,
+    "pursuer_fuel": 256.5099636008446,
+    "evader_fuel": 165.72709958860244,
+    "pred_r_e": 1616930.0532853948,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1883835.479272523,
+      1301462.019714017,
+      1665492.6608696447
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 455626.9328962871,
+    "param_error": 455626.9328962871,
+    "relative_param_error": 0.3286764825972935,
+    "param_mse_log": 0.10576001036205507,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 29,
+    "return": -2901.4480918228946,
+    "length": 270,
+    "distance": 116.71928832597237,
+    "intercepted": true,
+    "pursuer_fuel": 225.85114358194357,
+    "evader_fuel": 133.2625391979472,
+    "pred_r_e": 1648121.8541363878,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1601174.797106532,
+      1626242.3329278035,
+      1716948.432374828
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 286822.8992198358,
+    "param_error": 286822.8992198358,
+    "relative_param_error": 0.20132623058189225,
+    "param_mse_log": 0.04776090642910518,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 30,
+    "return": -3698.3106038119927,
+    "length": 343,
+    "distance": 118.63357556944557,
+    "intercepted": true,
+    "pursuer_fuel": 288.46884747206076,
+    "evader_fuel": 197.1761806828609,
+    "pred_r_e": 1585448.1756592027,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1705219.5984999104,
+      1348237.147858838,
+      1702887.7806188595
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 368031.55667407095,
+    "param_error": 368031.55667407095,
+    "relative_param_error": 0.2607640889135007,
+    "param_mse_log": 0.0696820650299227,
+    "policy_loss": 0.0016141039474556844,
+    "value_loss": 90701.29052734375,
+    "entropy": 3.067170182863871,
+    "approx_kl": 0.014567161910235882
+  },
+  {
+    "episode": 31,
+    "return": -2922.622429088719,
+    "length": 275,
+    "distance": 118.29824959819945,
+    "intercepted": true,
+    "pursuer_fuel": 228.98859745754828,
+    "evader_fuel": 132.95385384066623,
+    "pred_r_e": 1571862.6476900904,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1607812.9405132341,
+      1401286.8543516095,
+      1706488.1482054275
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 316679.3126520657,
+    "param_error": 316679.3126520657,
+    "relative_param_error": 0.2205363103497835,
+    "param_mse_log": 0.05203685600718833,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 32,
+    "return": -3504.890203050275,
+    "length": 265,
+    "distance": 117.36109907788011,
+    "intercepted": true,
+    "pursuer_fuel": 221.3844391559643,
+    "evader_fuel": 126.26551104131215,
+    "pred_r_e": 1583709.725704707,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1699984.6945963092,
+      1515994.1474744943,
+      1535150.3350433174
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 366280.0706928325,
+    "param_error": 366280.0706928325,
+    "relative_param_error": 0.2504443327466848,
+    "param_mse_log": 0.07896827351598694,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 33,
+    "return": -3643.8900894640356,
+    "length": 273,
+    "distance": 116.62448876273305,
+    "intercepted": true,
+    "pursuer_fuel": 227.97965496064478,
+    "evader_fuel": 135.06737900489983,
+    "pred_r_e": 1528929.5231489856,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1628540.0513765696,
+      1542125.70887757,
+      1416122.8091928167
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 373430.51110206096,
+    "param_error": 373430.51110206096,
+    "relative_param_error": 0.2434701191287456,
+    "param_mse_log": 0.08597143207783764,
+    "policy_loss": 0.0018273148452863097,
+    "value_loss": 88354.52783203125,
+    "entropy": 3.067622721195221,
+    "approx_kl": 0.005167647982792308
+  },
+  {
+    "episode": 34,
+    "return": -3955.19252067273,
+    "length": 265,
+    "distance": 118.98877295612246,
+    "intercepted": true,
+    "pursuer_fuel": 220.58280621678574,
+    "evader_fuel": 124.78440741634661,
+    "pred_r_e": 1689021.97111806,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1836009.1383856656,
+      1673142.3719749497,
+      1557914.4029935647
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 433745.70245568355,
+    "param_error": 433745.70245568355,
+    "relative_param_error": 0.30533937726225996,
+    "param_mse_log": 0.10001907141100996,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 35,
+    "return": -2793.9125147308505,
+    "length": 270,
+    "distance": 118.64173096514196,
+    "intercepted": true,
+    "pursuer_fuel": 225.38202360897606,
+    "evader_fuel": 132.96899692868124,
+    "pred_r_e": 1692302.5589299921,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1685551.6079060016,
+      1403713.0208497208,
+      1987643.048034255
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 248065.17967400863,
+    "param_error": 248065.17967400863,
+    "relative_param_error": 0.1968312573093918,
+    "param_mse_log": 0.05231956946995627,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 36,
+    "return": -3068.6442842816523,
+    "length": 280,
+    "distance": 118.26849656252304,
+    "intercepted": true,
+    "pursuer_fuel": 233.6314232646853,
+    "evader_fuel": 141.10487020983942,
+    "pred_r_e": 1679931.0538697345,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1708378.5024520806,
+      1439899.0638833656,
+      1891515.5952737574
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 275654.61443165253,
+    "param_error": 275654.61443165253,
+    "relative_param_error": 0.2112962838674082,
+    "param_mse_log": 0.05618234376160732,
+    "policy_loss": -0.0037022188771516085,
+    "value_loss": 122501.2060546875,
+    "entropy": 3.069145917892456,
+    "approx_kl": 0.023712273764734466
+  },
+  {
+    "episode": 37,
+    "return": -2262.725577237792,
+    "length": 258,
+    "distance": 116.07267511978384,
+    "intercepted": true,
+    "pursuer_fuel": 213.9416906150142,
+    "evader_fuel": 121.41741469139487,
+    "pred_r_e": 1441123.1839059042,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1301227.2723679035,
+      1339017.1950983615,
+      1683125.0842514476
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 243028.33100603148,
+    "param_error": 243028.33100603148,
+    "relative_param_error": 0.14886109605139586,
+    "param_mse_log": 0.02518526233696296,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 38,
+    "return": -2706.0948898693096,
+    "length": 272,
+    "distance": 117.10959929978893,
+    "intercepted": true,
+    "pursuer_fuel": 227.36604233170814,
+    "evader_fuel": 137.11974159757048,
+    "pred_r_e": 1560658.452525828,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1533901.5550454822,
+      1340414.1714214366,
+      1807659.6311105653
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 278609.2508378268,
+    "param_error": 278609.2508378268,
+    "relative_param_error": 0.19575297228715496,
+    "param_mse_log": 0.03996894703651069,
+    "policy_loss": -0.0021365801027665534,
+    "value_loss": 31204.71728515625,
+    "entropy": 3.073465973138809,
+    "approx_kl": 0.00433146315238749
+  },
+  {
+    "episode": 39,
+    "return": -3316.4734124322185,
+    "length": 257,
+    "distance": 117.97854744781112,
+    "intercepted": true,
+    "pursuer_fuel": 213.47858930480643,
+    "evader_fuel": 118.74622521757469,
+    "pred_r_e": 1615969.5477426655,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1558523.4482998261,
+      1789052.3614215953,
+      1500332.8335065753
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 399080.99207161536,
+    "param_error": 399080.99207161536,
+    "relative_param_error": 0.25919847873281454,
+    "param_mse_log": 0.07013794855643429,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 40,
+    "return": -3216.838082547367,
+    "length": 263,
+    "distance": 116.60462776503931,
+    "intercepted": true,
+    "pursuer_fuel": 218.38885297308926,
+    "evader_fuel": 123.17361432887749,
+    "pred_r_e": 1711390.5727983315,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1763069.7694173213,
+      1507630.3536112285,
+      1863471.5953664444
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 280655.94014654943,
+    "param_error": 280655.94014654943,
+    "relative_param_error": 0.2171429562430021,
+    "param_mse_log": 0.06414989257926053,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 41,
+    "return": -3450.0975860970757,
+    "length": 269,
+    "distance": 117.76318710866497,
+    "intercepted": true,
+    "pursuer_fuel": 224.09227254463627,
+    "evader_fuel": 131.47292253587193,
+    "pred_r_e": 1835937.7535237034,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1841456.0050976581,
+      1615716.879925128,
+      2050640.3755483234
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 252604.42019036986,
+    "param_error": 252604.42019036986,
+    "relative_param_error": 0.21465881891799765,
+    "param_mse_log": 0.0744573007631295,
+    "policy_loss": -0.002072175887102882,
+    "value_loss": 67113.67594401042,
+    "entropy": 3.0795222520828247,
+    "approx_kl": 0.006889167008921504
+  },
+  {
+    "episode": 42,
+    "return": -3806.9813726756984,
+    "length": 268,
+    "distance": 117.0375558701793,
+    "intercepted": true,
+    "pursuer_fuel": 224.2848310444678,
+    "evader_fuel": 132.16848229715848,
+    "pred_r_e": 1765132.4190698483,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1801777.1607911927,
+      1843897.1190442326,
+      1649722.9773741192
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 448650.4341537687,
+    "param_error": 448650.4341537687,
+    "relative_param_error": 0.31721029242216453,
+    "param_mse_log": 0.09298247233386293,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 43,
+    "return": -4248.058106296098,
+    "length": 257,
+    "distance": 118.266427573662,
+    "intercepted": true,
+    "pursuer_fuel": 212.9540623743655,
+    "evader_fuel": 116.73302794617999,
+    "pred_r_e": 1523673.60585549,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1697388.4478962268,
+      1539278.0459690504,
+      1334354.3237011933
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 424585.359408661,
+    "param_error": 424585.359408661,
+    "relative_param_error": 0.27733426541427814,
+    "param_mse_log": 0.11200097133298781,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 44,
+    "return": -3272.7879320709717,
+    "length": 271,
+    "distance": 119.88812622810156,
+    "intercepted": true,
+    "pursuer_fuel": 226.16072491778425,
+    "evader_fuel": 133.97992833821328,
+    "pred_r_e": 1595329.6263203677,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1717357.6211921324,
+      1315405.7701426048,
+      1753225.487626366
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 366242.1211410538,
+    "param_error": 366242.1211410538,
+    "relative_param_error": 0.2631578746879953,
+    "param_mse_log": 0.07073616175252419,
+    "policy_loss": -0.002893778553698212,
+    "value_loss": 158333.75748697916,
+    "entropy": 3.083394239346186,
+    "approx_kl": 0.007121547008864582
+  },
+  {
+    "episode": 45,
+    "return": -4638.193665225602,
+    "length": 260,
+    "distance": 117.97589941442008,
+    "intercepted": true,
+    "pursuer_fuel": 215.84262364691628,
+    "evader_fuel": 121.87639478231819,
+    "pred_r_e": 1439245.17060592,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1655176.7962299169,
+      1409092.1998066513,
+      1253466.5157811919
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 480872.69354735786,
+    "param_error": 480872.69354735786,
+    "relative_param_error": 0.30624844931836454,
+    "param_mse_log": 0.1278927083971073,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 46,
+    "return": -3170.306616156,
+    "length": 268,
+    "distance": 117.80620307591366,
+    "intercepted": true,
+    "pursuer_fuel": 224.19553738735024,
+    "evader_fuel": 132.46894642101452,
+    "pred_r_e": 1619473.3735053074,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1477815.1787519618,
+      1859486.2013125627,
+      1521118.7404513976
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 388727.54653770896,
+    "param_error": 388727.54653770896,
+    "relative_param_error": 0.24757201748928578,
+    "param_mse_log": 0.06169378368633144,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 47,
+    "return": -4411.518089304678,
+    "length": 265,
+    "distance": 117.18632089038181,
+    "intercepted": true,
+    "pursuer_fuel": 220.7523123803247,
+    "evader_fuel": 128.11290699311476,
+    "pred_r_e": 1591426.904903046,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1892130.8369184064,
+      1309885.9523793724,
+      1572263.925411359
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 486660.31970922503,
+    "param_error": 486660.31970922503,
+    "relative_param_error": 0.3444284796431538,
+    "param_mse_log": 0.11555740608763153,
+    "policy_loss": -0.002730168324584762,
+    "value_loss": 151189.708984375,
+    "entropy": 3.086856096982956,
+    "approx_kl": 0.004317350666193913
+  },
+  {
+    "episode": 48,
+    "return": -3560.8043319333356,
+    "length": 264,
+    "distance": 118.35061766398202,
+    "intercepted": true,
+    "pursuer_fuel": 220.56162470523023,
+    "evader_fuel": 131.04677550591578,
+    "pred_r_e": 1686804.4537223044,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1821123.381360333,
+      1414821.1921033026,
+      1824468.787703277
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 343944.4671845844,
+    "param_error": 343944.4671845844,
+    "relative_param_error": 0.2602709695488277,
+    "param_mse_log": 0.07774246036281567,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 49,
+    "return": -3568.0993094850055,
+    "length": 266,
+    "distance": 118.08579013735698,
+    "intercepted": true,
+    "pursuer_fuel": 221.56146589512306,
+    "evader_fuel": 130.3483966897191,
+    "pred_r_e": 1619698.03573409,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1762887.4544474166,
+      1403346.6770494308,
+      1692859.9757054225
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 372226.9338975211,
+    "param_error": 372226.9338975211,
+    "relative_param_error": 0.26725843520840303,
+    "param_mse_log": 0.07633780096432001,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 50,
+    "return": -3028.495615964347,
+    "length": 259,
+    "distance": 115.42080224741888,
+    "intercepted": true,
+    "pursuer_fuel": 214.90121432082788,
+    "evader_fuel": 120.83457021265549,
+    "pred_r_e": 1575962.0466276687,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1614339.188268079,
+      1449584.1472710934,
+      1663962.8043438338
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 316930.7455510506,
+    "param_error": 316930.7455510506,
+    "relative_param_error": 0.21895615181813563,
+    "param_mse_log": 0.05434928986227514,
+    "policy_loss": -0.0024360931711271405,
+    "value_loss": 153324.99641927084,
+    "entropy": 3.0927996834119162,
+    "approx_kl": 0.005387160480798532
+  },
+  {
+    "episode": 51,
+    "return": -4251.471924925857,
+    "length": 266,
+    "distance": 116.01396813100618,
+    "intercepted": true,
+    "pursuer_fuel": 221.32130701397818,
+    "evader_fuel": 128.76737585866277,
+    "pred_r_e": 1726527.2602955494,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1981999.3320954535,
+      1485805.2292541277,
+      1711777.2195370672
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 411472.29443475284,
+    "param_error": 411472.29443475284,
+    "relative_param_error": 0.3099601277954709,
+    "param_mse_log": 0.11020351219115886,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 52,
+    "return": -3071.874986509972,
+    "length": 264,
+    "distance": 118.38991091972417,
+    "intercepted": true,
+    "pursuer_fuel": 220.87742603134765,
+    "evader_fuel": 129.2671069331427,
+    "pred_r_e": 1761363.8834658246,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1722601.3267883682,
+      1609953.1802646518,
+      1951537.1433444538
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 243672.45456952206,
+    "param_error": 243672.45456952206,
+    "relative_param_error": 0.19487477670965161,
+    "param_mse_log": 0.05571284781444454,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 53,
+    "return": -2453.6898272507956,
+    "length": 261,
+    "distance": 116.69757564305247,
+    "intercepted": true,
+    "pursuer_fuel": 216.61659559947128,
+    "evader_fuel": 121.71702538835275,
+    "pred_r_e": 1529775.4687621528,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1418694.6261374792,
+      1545779.346279005,
+      1624852.433869974
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 232687.61532950005,
+    "param_error": 232687.61532950005,
+    "relative_param_error": 0.1479198533461825,
+    "param_mse_log": 0.03270579525959266,
+    "policy_loss": -0.006354994412201147,
+    "value_loss": 112243.46158854167,
+    "entropy": 3.0967852075894675,
+    "approx_kl": 0.011155115071839342
+  },
+  {
+    "episode": 54,
+    "return": -3202.811947377363,
+    "length": 255,
+    "distance": 117.17459690483821,
+    "intercepted": true,
+    "pursuer_fuel": 210.9526541248775,
+    "evader_fuel": 113.35154903902034,
+    "pred_r_e": 1797827.4252018407,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1774808.1105173077,
+      1694598.4238759158,
+      1924075.741212299
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 298443.5977269748,
+    "param_error": 298443.5977269748,
+    "relative_param_error": 0.23267572462584918,
+    "param_mse_log": 0.06675646105940754,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 55,
+    "return": -3514.547135042707,
+    "length": 264,
+    "distance": 118.88902772328724,
+    "intercepted": true,
+    "pursuer_fuel": 220.20715162805038,
+    "evader_fuel": 126.59643140901126,
+    "pred_r_e": 1622651.710468551,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1730932.1575923471,
+      1590001.1565779406,
+      1547021.8172353648
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 374637.1656449743,
+    "param_error": 374637.1656449743,
+    "relative_param_error": 0.2587736022677696,
+    "param_mse_log": 0.08236457700690537,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 56,
+    "return": -2581.722384126206,
+    "length": 267,
+    "distance": 116.84985674976106,
+    "intercepted": true,
+    "pursuer_fuel": 222.5240940736312,
+    "evader_fuel": 128.846884989065,
+    "pred_r_e": 1661298.9202990031,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1590309.5968398228,
+      1548157.582819828,
+      1845429.5812373587
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 215574.14426087867,
+    "param_error": 215574.14426087867,
+    "relative_param_error": 0.16128567157255616,
+    "param_mse_log": 0.03871244805099651,
+    "policy_loss": -0.0040094772120937705,
+    "value_loss": 77024.77962239583,
+    "entropy": 3.09768944978714,
+    "approx_kl": 0.005487991749153783
+  },
+  {
+    "episode": 57,
+    "return": -3649.608595225398,
+    "length": 263,
+    "distance": 116.52424086658168,
+    "intercepted": true,
+    "pursuer_fuel": 219.06480507270612,
+    "evader_fuel": 126.93031711890963,
+    "pred_r_e": 1467302.5909220849,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1599814.3509089588,
+      1414428.248448987,
+      1387665.173408309
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 415906.97635055427,
+    "param_error": 415906.97635055427,
+    "relative_param_error": 0.26723290643628034,
+    "param_mse_log": 0.08987668579722748,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 58,
+    "return": -3527.513967033481,
+    "length": 266,
+    "distance": 119.49788775174976,
+    "intercepted": true,
+    "pursuer_fuel": 221.6071146844678,
+    "evader_fuel": 127.31172935703997,
+    "pred_r_e": 1663269.181793324,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1801321.2388695092,
+      1306864.0522561674,
+      1881622.254254296
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 354278.3107863486,
+    "param_error": 354278.3107863486,
+    "relative_param_error": 0.26845456072298823,
+    "param_mse_log": 0.07928077500925303,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 59,
+    "return": -2343.274866115141,
+    "length": 265,
+    "distance": 118.552928193793,
+    "intercepted": true,
+    "pursuer_fuel": 221.00400640733588,
+    "evader_fuel": 127.07929621080142,
+    "pred_r_e": 1542654.9585824935,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1432470.5444203198,
+      1470130.5365893687,
+      1725363.7947377919
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 228992.07103105308,
+    "param_error": 228992.07103105308,
+    "relative_param_error": 0.15183812365167362,
+    "param_mse_log": 0.026920784208259347,
+    "policy_loss": -0.0038152355700731277,
+    "value_loss": 95798.1806640625,
+    "entropy": 3.0932826697826385,
+    "approx_kl": 0.007009561639279127
+  },
+  {
+    "episode": 60,
+    "return": -2969.4875452153433,
+    "length": 267,
+    "distance": 116.628172706762,
+    "intercepted": true,
+    "pursuer_fuel": 221.88861935963575,
+    "evader_fuel": 127.48613120135417,
+    "pred_r_e": 1604888.1121040853,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1646179.6517397533,
+      1532213.731976862,
+      1636270.9525956407
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 309231.6557224169,
+    "param_error": 309231.6557224169,
+    "relative_param_error": 0.21491820862412428,
+    "param_mse_log": 0.05986989124645234,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 61,
+    "return": -2949.258174293812,
+    "length": 264,
+    "distance": 119.40036759602184,
+    "intercepted": true,
+    "pursuer_fuel": 219.68071960232155,
+    "evader_fuel": 124.76099615886304,
+    "pred_r_e": 1776953.0444053465,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1667914.2414692724,
+      1802661.2074365756,
+      1860283.6843101913
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 320097.2548652189,
+    "param_error": 320097.2548652189,
+    "relative_param_error": 0.23530399493881793,
+    "param_mse_log": 0.056826125353856866,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 62,
+    "return": -3490.1756733256007,
+    "length": 282,
+    "distance": 118.2129869179054,
+    "intercepted": true,
+    "pursuer_fuel": 235.46126300621555,
+    "evader_fuel": 143.17776233863023,
+    "pred_r_e": 1698417.8398462192,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1811902.4355508792,
+      1444142.4509320725,
+      1839208.633055706
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 326183.7838543669,
+    "param_error": 326183.7838543669,
+    "relative_param_error": 0.2488958617515604,
+    "param_mse_log": 0.07448414233649411,
+    "policy_loss": -0.0020957307424396276,
+    "value_loss": 48175.75830078125,
+    "entropy": 3.0898914138476052,
+    "approx_kl": 0.005218094874483843
+  },
+  {
+    "episode": 63,
+    "return": -3497.0004269011843,
+    "length": 266,
+    "distance": 118.82600037064849,
+    "intercepted": true,
+    "pursuer_fuel": 221.64175032287457,
+    "evader_fuel": 128.95061699073958,
+    "pred_r_e": 1648200.500333,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1694432.7833868722,
+      1688764.4801825369,
+      1561404.2374295914
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 390597.6753799392,
+    "param_error": 390597.6753799392,
+    "relative_param_error": 0.26709489303402506,
+    "param_mse_log": 0.07723236095976181,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 64,
+    "return": -2681.983519857363,
+    "length": 265,
+    "distance": 119.10666671858944,
+    "intercepted": true,
+    "pursuer_fuel": 220.7226926278505,
+    "evader_fuel": 125.49197916916646,
+    "pred_r_e": 1540340.0688485205,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1520904.2452779214,
+      1471780.3212564038,
+      1628335.640011236
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 290262.76133676054,
+    "param_error": 290262.76133676054,
+    "relative_param_error": 0.19289322374837525,
+    "param_mse_log": 0.04461841947672975,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 65,
+    "return": -3146.2471125913717,
+    "length": 267,
+    "distance": 116.44089131138023,
+    "intercepted": true,
+    "pursuer_fuel": 222.35475868346734,
+    "evader_fuel": 129.37524234695968,
+    "pred_r_e": 1676365.6442261564,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1634850.5784436301,
+      1802935.531709657,
+      1591310.8225251825
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 398825.0958760349,
+    "param_error": 398825.0958760349,
+    "relative_param_error": 0.26951474364442135,
+    "param_mse_log": 0.07025239169769208,
+    "policy_loss": -0.001916368491947651,
+    "value_loss": 81711.87630208333,
+    "entropy": 3.0924714704354606,
+    "approx_kl": 0.011497630194450418
+  },
+  {
+    "episode": 66,
+    "return": -2310.384326545713,
+    "length": 260,
+    "distance": 119.21045199617956,
+    "intercepted": true,
+    "pursuer_fuel": 216.20791592745596,
+    "evader_fuel": 124.24472735324154,
+    "pred_r_e": 1656971.209421327,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1565543.1373061622,
+      1477121.2883091173,
+      1928249.2026487016
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 203390.8821161144,
+    "param_error": 203390.8821161144,
+    "relative_param_error": 0.15591700501764222,
+    "param_mse_log": 0.03374081205285978,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 67,
+    "return": -3195.8643043284756,
+    "length": 271,
+    "distance": 116.87544954102567,
+    "intercepted": true,
+    "pursuer_fuel": 225.8188263021738,
+    "evader_fuel": 131.17621973288553,
+    "pred_r_e": 1898882.198961244,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1700663.8924936543,
+      1986009.023339944,
+      2009973.681050134
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 342233.07826115476,
+    "param_error": 342233.07826115476,
+    "relative_param_error": 0.25988644837005126,
+    "param_mse_log": 0.07163709099666281,
+    "policy_loss": -0.007189549156464636,
+    "value_loss": 39174.456705729164,
+    "entropy": 3.0989478627840676,
+    "approx_kl": 0.010745975906805446
+  },
+  {
+    "episode": 68,
+    "return": -2982.4122577413705,
+    "length": 261,
+    "distance": 115.8361239727745,
+    "intercepted": true,
+    "pursuer_fuel": 216.5579186936943,
+    "evader_fuel": 121.28468628606144,
+    "pred_r_e": 1750027.1895567446,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1741196.4165662997,
+      1658249.8355784728,
+      1850635.3165254607
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 299603.6452064373,
+    "param_error": 299603.6452064373,
+    "relative_param_error": 0.22705783640032692,
+    "param_mse_log": 0.06236419284638251,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 69,
+    "return": -1797.8790917484946,
+    "length": 265,
+    "distance": 117.6248402174233,
+    "intercepted": true,
+    "pursuer_fuel": 220.65073363441704,
+    "evader_fuel": 126.8826533858912,
+    "pred_r_e": 1527900.478927403,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1253453.9081587752,
+      1555074.3686064817,
+      1775173.1600169516
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 127785.03891610175,
+    "param_error": 127785.03891610175,
+    "relative_param_error": 0.07576519316608604,
+    "param_mse_log": 0.009383396406338174,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 70,
+    "return": -3623.169494005546,
+    "length": 262,
+    "distance": 119.77233467386895,
+    "intercepted": true,
+    "pursuer_fuel": 218.4090529627715,
+    "evader_fuel": 125.05929208406617,
+    "pred_r_e": 1643579.6432752546,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1806430.571682461,
+      1588172.0922072357,
+      1536136.2659360669
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 402822.13265121,
+    "param_error": 402822.13265121,
+    "relative_param_error": 0.2820338617196127,
+    "param_mse_log": 0.09593285124621202,
+    "policy_loss": -0.0061406189342960715,
+    "value_loss": 44848.849283854164,
+    "entropy": 3.103650768597921,
+    "approx_kl": 0.018142710866717
+  },
+  {
+    "episode": 71,
+    "return": -2128.1963188313325,
+    "length": 257,
+    "distance": 116.57083518107551,
+    "intercepted": true,
+    "pursuer_fuel": 212.42455766726312,
+    "evader_fuel": 115.94866823894276,
+    "pred_r_e": 1589711.0542882532,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1300162.8619052968,
+      1818773.0585671663,
+      1650197.242392296
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 272912.89269338903,
+    "param_error": 272912.89269338903,
+    "relative_param_error": 0.16633470344810386,
+    "param_mse_log": 0.029232498339295754,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 72,
+    "return": -2932.384293716883,
+    "length": 273,
+    "distance": 118.26532233452873,
+    "intercepted": true,
+    "pursuer_fuel": 228.79872774347396,
+    "evader_fuel": 139.0274304298922,
+    "pred_r_e": 1752175.193764245,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1726311.6443123529,
+      1716561.5593389971,
+      1813652.3776413843
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 326406.9420033219,
+    "param_error": 326406.9420033219,
+    "relative_param_error": 0.24129705130488785,
+    "param_mse_log": 0.06348079192790057,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 73,
+    "return": -3237.0999137729696,
+    "length": 260,
+    "distance": 117.19640342324264,
+    "intercepted": true,
+    "pursuer_fuel": 216.4244935743328,
+    "evader_fuel": 121.12559457618289,
+    "pred_r_e": 1562937.7842692323,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1495030.3576366259,
+      1797717.162430711,
+      1396065.8327403604
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 415560.5624423255,
+    "param_error": 415560.5624423255,
+    "relative_param_error": 0.25961206626858574,
+    "param_mse_log": 0.07947433767788233,
+    "policy_loss": -0.007671293763754268,
+    "value_loss": 78972.70638020833,
+    "entropy": 3.1037667294343314,
+    "approx_kl": 0.013111478765495121
+  },
+  {
+    "episode": 74,
+    "return": -3082.379855321206,
+    "length": 271,
+    "distance": 119.46641240078448,
+    "intercepted": true,
+    "pursuer_fuel": 227.42666268902144,
+    "evader_fuel": 135.9613207045472,
+    "pred_r_e": 1640819.995621778,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1642402.3880809252,
+      1726759.5650874209,
+      1553298.0336969886
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 388621.3064904525,
+    "param_error": 388621.3064904525,
+    "relative_param_error": 0.26150268694109186,
+    "param_mse_log": 0.07188849805931326,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 75,
+    "return": -1862.0086354346895,
+    "length": 259,
+    "distance": 114.9414147533245,
+    "intercepted": true,
+    "pursuer_fuel": 215.26441761480024,
+    "evader_fuel": 120.72575739502977,
+    "pred_r_e": 1537520.7310219314,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1399592.7412757427,
+      1368861.1561313153,
+      1844108.295658737
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 212207.76316189682,
+    "param_error": 212207.76316189682,
+    "relative_param_error": 0.1447786380973464,
+    "param_mse_log": 0.021742659634942832,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 76,
+    "return": -2174.413319260835,
+    "length": 256,
+    "distance": 115.90149491705156,
+    "intercepted": true,
+    "pursuer_fuel": 211.99750199448908,
+    "evader_fuel": 116.26424248241031,
+    "pred_r_e": 1722418.389306264,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1566825.8727050147,
+      1648571.4340401199,
+      1951857.8611736572
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 204513.14852382577,
+    "param_error": 204513.14852382577,
+    "relative_param_error": 0.15797532274965256,
+    "param_mse_log": 0.0339560587391736,
+    "policy_loss": -0.00572257434638838,
+    "value_loss": 67049.47233072917,
+    "entropy": 3.1053141951560974,
+    "approx_kl": 0.014537405998756489
+  },
+  {
+    "episode": 77,
+    "return": -2361.2504174987675,
+    "length": 278,
+    "distance": 118.15491341188547,
+    "intercepted": true,
+    "pursuer_fuel": 232.01814779210247,
+    "evader_fuel": 138.87858583379602,
+    "pred_r_e": 1652443.9015968787,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1560978.5443418827,
+      1631080.9864989268,
+      1765272.1739498263
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 258929.11896366105,
+    "param_error": 258929.11896366105,
+    "relative_param_error": 0.18285819452919524,
+    "param_mse_log": 0.039440618439791485,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 78,
+    "return": -1868.9738814009802,
+    "length": 268,
+    "distance": 118.42888852732442,
+    "intercepted": true,
+    "pursuer_fuel": 223.7710797476027,
+    "evader_fuel": 129.03758720822725,
+    "pred_r_e": 1678557.341384987,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1421494.7630070501,
+      1713413.5836932966,
+      1900763.677454614
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 194714.88974857758,
+    "param_error": 194714.88974857758,
+    "relative_param_error": 0.13810290908211031,
+    "param_mse_log": 0.02022702808625947,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 79,
+    "return": -2436.0519783285818,
+    "length": 260,
+    "distance": 119.55735226597056,
+    "intercepted": true,
+    "pursuer_fuel": 216.79092320324924,
+    "evader_fuel": 120.240381110135,
+    "pred_r_e": 1653080.7485179733,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1536769.2831238522,
+      1750433.950792018,
+      1672039.01163805
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 321721.4074259401,
+    "param_error": 321721.4074259401,
+    "relative_param_error": 0.21666818530413337,
+    "param_mse_log": 0.04679177575517388,
+    "policy_loss": -0.005797932622954249,
+    "value_loss": 19598.342732747395,
+    "entropy": 3.1088122030099234,
+    "approx_kl": 0.009882624474509308
+  },
+  {
+    "episode": 80,
+    "return": -2226.180947025937,
+    "length": 264,
+    "distance": 117.44893208820163,
+    "intercepted": true,
+    "pursuer_fuel": 220.29599521614512,
+    "evader_fuel": 126.48173471490142,
+    "pred_r_e": 1770142.4549021479,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1571440.341466348,
+      1765377.6287278389,
+      1973609.3945122568
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 237736.19189397665,
+    "param_error": 237736.19189397665,
+    "relative_param_error": 0.18089562699844722,
+    "param_mse_log": 0.03861956035202916,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 81,
+    "return": -1670.1526168661355,
+    "length": 264,
+    "distance": 115.35995586034963,
+    "intercepted": true,
+    "pursuer_fuel": 220.04821026594377,
+    "evader_fuel": 125.21450442980434,
+    "pred_r_e": 1558860.0138896958,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1349736.4570904607,
+      1553073.9530986166,
+      1773769.6314800098
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 159680.25956968917,
+    "param_error": 159680.25956968917,
+    "relative_param_error": 0.10347119750253116,
+    "param_mse_log": 0.015532898645043031,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 82,
+    "return": -2978.084640695998,
+    "length": 265,
+    "distance": 119.92982983799634,
+    "intercepted": true,
+    "pursuer_fuel": 221.6737673494842,
+    "evader_fuel": 127.7433378936609,
+    "pred_r_e": 1640466.3824956038,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1755109.223943117,
+      1292793.892867208,
+      1873496.030676486
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 346273.10013314104,
+    "param_error": 346273.10013314104,
+    "relative_param_error": 0.2594069516837341,
+    "param_mse_log": 0.07325454200134048,
+    "policy_loss": -0.004163435194641352,
+    "value_loss": 22974.596150716145,
+    "entropy": 3.11091277996699,
+    "approx_kl": 0.004516793880611658
+  },
+  {
+    "episode": 83,
+    "return": -3158.4148207003855,
+    "length": 271,
+    "distance": 117.81857975508726,
+    "intercepted": true,
+    "pursuer_fuel": 226.4658637267218,
+    "evader_fuel": 135.14891894795784,
+    "pred_r_e": 1754533.4564999153,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1822889.8110348417,
+      1672968.7193367134,
+      1767741.8391281904
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 359372.2304144549,
+    "param_error": 359372.2304144549,
+    "relative_param_error": 0.26738104673061375,
+    "param_mse_log": 0.0799939041467035,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 84,
+    "return": -2075.5436833630793,
+    "length": 270,
+    "distance": 116.1658361050343,
+    "intercepted": true,
+    "pursuer_fuel": 225.55117611248426,
+    "evader_fuel": 133.19158812416163,
+    "pred_r_e": 1793043.0606133484,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1456291.6553557033,
+      1914717.7650107138,
+      2008119.7614736282
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 237629.8862975963,
+    "param_error": 237629.8862975963,
+    "relative_param_error": 0.17402391279980503,
+    "param_mse_log": 0.03361273186606872,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 85,
+    "return": -1969.5856718938771,
+    "length": 260,
+    "distance": 117.5713638660154,
+    "intercepted": true,
+    "pursuer_fuel": 216.22302065257344,
+    "evader_fuel": 118.99521315964907,
+    "pred_r_e": 1489376.5747405302,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1356445.618647786,
+      1537051.112485212,
+      1574632.9930885932
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 231587.17102466026,
+    "param_error": 231587.17102466026,
+    "relative_param_error": 0.1399194650236865,
+    "param_mse_log": 0.032310006724808694,
+    "policy_loss": -0.00358087212468187,
+    "value_loss": 69937.85009765625,
+    "entropy": 3.1145870784918466,
+    "approx_kl": 0.005190004943870008
+  },
+  {
+    "episode": 86,
+    "return": -2334.4853275579508,
+    "length": 267,
+    "distance": 117.07681370426774,
+    "intercepted": true,
+    "pursuer_fuel": 222.9734903623438,
+    "evader_fuel": 127.81334217830545,
+    "pred_r_e": 1471260.9821766373,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1400345.8128979518,
+      1519653.9620038357,
+      1493783.1716281245
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 278969.5597553305,
+    "param_error": 278969.5597553305,
+    "relative_param_error": 0.16953179412600528,
+    "param_mse_log": 0.046457663346192425,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 87,
+    "return": -1624.9666678814242,
+    "length": 270,
+    "distance": 119.55213059217495,
+    "intercepted": true,
+    "pursuer_fuel": 225.46535841098986,
+    "evader_fuel": 130.69420279105765,
+    "pred_r_e": 1516289.0711243032,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1314758.0698551673,
+      1446843.54842694,
+      1787265.5950908018
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 176882.97544580846,
+    "param_error": 176882.97544580846,
+    "relative_param_error": 0.11266118685950156,
+    "param_mse_log": 0.013826939248116838,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 88,
+    "return": -1920.4017733773562,
+    "length": 269,
+    "distance": 117.89621223947539,
+    "intercepted": true,
+    "pursuer_fuel": 225.29031579041262,
+    "evader_fuel": 131.6906261597701,
+    "pred_r_e": 1552016.5956633948,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1422461.50512151,
+      1260449.618197116,
+      1973138.6636715578
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 212957.7410842787,
+    "param_error": 212957.7410842787,
+    "relative_param_error": 0.15374102688781813,
+    "param_mse_log": 0.029810384103529004,
+    "policy_loss": -0.0032461557032850883,
+    "value_loss": 18982.776611328125,
+    "entropy": 3.1117188235123954,
+    "approx_kl": 0.0079882200807333
+  },
+  {
+    "episode": 89,
+    "return": -2457.8792154158327,
+    "length": 276,
+    "distance": 117.44861671776307,
+    "intercepted": true,
+    "pursuer_fuel": 231.08991593461096,
+    "evader_fuel": 136.3936335105265,
+    "pred_r_e": 1797562.088983456,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1671706.880927842,
+      1782085.295820034,
+      1938894.0902024917
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 288299.36218179483,
+    "param_error": 288299.36218179483,
+    "relative_param_error": 0.21919620367466056,
+    "param_mse_log": 0.054170545316769174,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  },
+  {
+    "episode": 90,
+    "return": -3221.025904063459,
+    "length": 264,
+    "distance": 116.47789487373271,
+    "intercepted": true,
+    "pursuer_fuel": 219.8203463991375,
+    "evader_fuel": 124.20713626567964,
+    "pred_r_e": 1535885.702876055,
+    "true_r_e": 1583333.3333333333,
+    "pred_r_e_diag": [
+      1708685.6763242162,
+      1203963.277901805,
+      1695008.1544021438
+    ],
+    "true_r_e_diag": [
+      1150000.0,
+      1550000.0,
+      2050000.0
+    ],
+    "abs_r_e_error": 419904.7480067558,
+    "param_error": 419904.7480067558,
+    "relative_param_error": 0.29407662788810546,
+    "param_mse_log": 0.0855897284056722,
+    "policy_loss": null,
+    "value_loss": null,
+    "entropy": null,
+    "approx_kl": null
+  }
+]

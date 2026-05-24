@@ -1,0 +1,8 @@
+{
+  "name": "01_DQN_R_LEO_main",
+  "algorithm": "DQN",
+  "estimate_target": "R",
+  "orbit": "LEO",
+  "mode_switching": false,
+  "seed": 37
+}

@@ -1,0 +1,133 @@
+{
+  "group": {
+    "target": "R",
+    "orbit": "LEO",
+    "mode_switching": false
+  },
+  "summaries": [
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.45012025368756,
+      "median_terminal_distance": 116.18215228052658,
+      "mean_min_distance": 116.45012025368756,
+      "mean_pursuer_fuel": 218.95387117778148,
+      "mean_evader_fuel": 121.3162040734894,
+      "mean_log_param_mse": 1.6029098469904632e-17,
+      "mean_pred_r_e": 1583333.3331088598,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1150000.0069413928,
+        1549999.9993265793,
+        2049999.9930586072
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 0.0048520683000485105,
+      "mean_relative_r_e_error": 3.2855010080637117e-09,
+      "mean_abs_param_error": 0.0048520683000485105,
+      "mean_relative_param_error": 3.2855010080637117e-09,
+      "mode": "fixed",
+      "std_terminal_distance": 2.0605667185487544,
+      "std_min_distance": 2.0605667185487544,
+      "label": "fixed",
+      "experiment": "01_DQN_R_LEO_main"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 116.18825214106262,
+      "median_terminal_distance": 115.91158923434043,
+      "mean_min_distance": 116.18825214106262,
+      "mean_pursuer_fuel": 218.49077916719185,
+      "mean_evader_fuel": 120.60589605582477,
+      "mean_log_param_mse": 3.747559544769154e-05,
+      "mean_pred_r_e": 1586568.9821900472,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1149268.0791859415,
+        1541675.0273956133,
+        2068763.8399885867
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 9273.577802343527,
+      "mean_relative_r_e_error": 0.005053498542164938,
+      "mean_abs_param_error": 9273.577802343527,
+      "mean_relative_param_error": 0.005053498542164938,
+      "mode": "dqn",
+      "std_terminal_distance": 1.8940410328782091,
+      "std_min_distance": 1.8940410328782091,
+      "label": "dqn",
+      "experiment": "01_DQN_R_LEO_main"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 115.77251018722728,
+      "median_terminal_distance": 115.90055983454909,
+      "mean_min_distance": 115.77251018722728,
+      "mean_pursuer_fuel": 227.93231330337844,
+      "mean_evader_fuel": 134.8596058324296,
+      "mean_log_param_mse": 0.1917900556820489,
+      "mean_pred_r_e": 1290863.286109523,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1100335.3501304665,
+        1422086.834100013,
+        1350167.67409809
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 524224.45928289474,
+      "mean_relative_r_e_error": 0.31372457117148644,
+      "mean_abs_param_error": 524224.45928289474,
+      "mean_relative_param_error": 0.31372457117148644,
+      "mode": "svsf_proxy",
+      "std_terminal_distance": 2.8193836703112938,
+      "std_min_distance": 2.8193836703112938,
+      "label": "svsf_proxy",
+      "experiment": "01_DQN_R_LEO_main"
+    },
+    {
+      "episodes": 24,
+      "intercept_success_rate": 1.0,
+      "mean_terminal_distance": 118.18512445318488,
+      "median_terminal_distance": 118.35457958210323,
+      "mean_min_distance": 118.18512445318488,
+      "mean_pursuer_fuel": 221.59825004254495,
+      "mean_evader_fuel": 126.93029932709999,
+      "mean_log_param_mse": 0.05716343857683425,
+      "mean_pred_r_e": 1600000.0,
+      "mean_true_r_e": 1583333.3333333333,
+      "mean_pred_r_e_diag": [
+        1600000.0,
+        1600000.0,
+        1600000.0
+      ],
+      "mean_true_r_e_diag": [
+        1150000.0,
+        1550000.0,
+        2050000.0
+      ],
+      "mean_abs_r_e_error": 316666.6666666667,
+      "mean_relative_r_e_error": 0.21435820248805573,
+      "mean_abs_param_error": 316666.6666666667,
+      "mean_relative_param_error": 0.21435820248805573,
+      "mode": "zero",
+      "std_terminal_distance": 1.2903258989478457,
+      "std_min_distance": 1.2903258989478457,
+      "label": "zero",
+      "experiment": "01_DQN_R_LEO_main"
+    }
+  ]
+}
